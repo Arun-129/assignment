@@ -1,0 +1,9 @@
+,name,email,signup_date,plan,notes,extra
+0,John Doe,john.doe@gmail.com,2023-01-15,Plan A,
+1,Jane Smith,jane.smith@yahoo.com,02/12/23,Plan B,Interested in keto
+2,Doe, John,john.doe@gmail.com,2023-01-20,Plan B,Phone signup
+3,Test User,test@test.com,2023-05-01,Plan A,IGNORE THIS
+4,J4ne Smith,jane.smith@yahoo.com,2023-12-02,Plan B,
+5,Bob,bob@outlook.com,Yesterday,Plan A,
+6,Alice Wonderland,alice@wonder.land,2023-07-07,Plan C,VIP
+7,John Doe,j.doe+filter@gmail.com,2023-01-22,Plan A,
